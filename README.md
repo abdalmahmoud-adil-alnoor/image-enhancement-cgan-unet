@@ -4,7 +4,7 @@ Image quality enhancement project using a conditional GAN (CGAN) with a U-Net ar
 
 ## Results image
 
-Real project result image — before-and-after grid (`before-after-grid.png`):
+Project result image — before-and-after grid (`before-after-grid.png`), comparing degraded input, a classical baseline and the learned model against the clean target:
 
 ![Before-and-after grid](before-after-grid.png)
 
@@ -13,17 +13,17 @@ Real project result image — before-and-after grid (`before-after-grid.png`):
 - Image preparation pipeline to prepare input images for the model
 - Conditional GAN (CGAN) with a U-Net architecture for image quality enhancement
 - Training and evaluation workflow for the enhancement model
-- Visual before-and-after comparison of enhanced outputs
+- Visual before-and-after comparison against a classical baseline
 
 ## Contents
 
 - `image-enhancement-cgan-unet.zip` — project archive (code and project files)
-- `before-after-grid.png` — real results image shown above
+- `before-after-grid.png` — results image shown above
 - `README.md` — this documentation
 
-## Notes
+## Honesty note
 
-Educational / portfolio project. Results can vary with the input images and training data used.
+Educational / portfolio project. As labelled in the results image, the example scenes are synthetic paired scenes used for demonstration, not real-world photographs. Results can vary with the input images and training data used.
 
 ## Skills
 
