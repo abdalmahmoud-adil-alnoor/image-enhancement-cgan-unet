@@ -1,0 +1,25 @@
+{
+  "data": "synthetic procedural scenes, 64 by 64 RGB, degraded with blur, low light, color cast, contrast compression and noise",
+  "train_count": 140,
+  "test_count": 40,
+  "patch_size": 7,
+  "train_seconds": 26.91,
+  "degraded": {
+    "psnr": 13.561605144425858,
+    "ssim": 0.41383295045558155,
+    "mae": 0.17358623381403918,
+    "count": 40
+  },
+  "classical": {
+    "psnr": 16.528390256666974,
+    "ssim": 0.46673720052701617,
+    "mae": 0.12365161754812096,
+    "count": 40
+  },
+  "learned": {
+    "psnr": 23.123314991107,
+    "ssim": 0.6299103714664832,
+    "mae": 0.04455327929844481,
+    "count": 40
+  }
+}

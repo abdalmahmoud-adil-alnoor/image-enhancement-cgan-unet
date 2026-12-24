@@ -1,0 +1,6 @@
+numpy>=1.24
+matplotlib>=3.7
+Pillow>=10.0
+pytest>=7.0
+# Optional, only for retraining the CGAN and U-Net in src/architecture.py:
+# torch>=2.0
